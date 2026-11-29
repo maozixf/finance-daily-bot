@@ -5716,6 +5716,23 @@
       "source_id": "2026-11-30_2026-12-13",
       "source_url": "https://duanxianxia.com/web/hotnews/iframe",
       "updated_at": "2026-11-30T07:05:22.943037+08:00"
+    },
+    "morning:2026-11-30": {
+      "message_digest": "93b2b24c2aa5439fd4dafb0c7d80c70e8aafcc227c6b18f2ecdd48351b137be6",
+      "channels": {
+        "mail-api-main": {
+          "status": "success",
+          "completed_parts": [
+            0
+          ],
+          "parts_total": 1,
+          "updated_at": "2026-11-30T07:15:33.496199+08:00",
+          "error": null
+        }
+      },
+      "source_id": "2547586",
+      "source_url": "https://www.cls.cn/detail/2547586",
+      "updated_at": "2026-11-30T07:15:33.496199+08:00"
     }
   }
 }

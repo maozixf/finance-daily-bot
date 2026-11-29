@@ -5699,6 +5699,23 @@
       "source_id": "k0nhfexvd8",
       "source_url": "https://www.jiuyangongshe.com/a/k0nhfexvd8",
       "updated_at": "2026-11-27T17:36:14.204360+08:00"
+    },
+    "weekly:2026-11-30": {
+      "message_digest": "da8cf06ae6e2d86c0002788c0bb4aa3b4b7dbac93f978a7192597e2951e7b6d5",
+      "channels": {
+        "mail-api-main": {
+          "status": "success",
+          "completed_parts": [
+            0
+          ],
+          "parts_total": 1,
+          "updated_at": "2026-11-30T07:05:22.943037+08:00",
+          "error": null
+        }
+      },
+      "source_id": "2026-11-30_2026-12-13",
+      "source_url": "https://duanxianxia.com/web/hotnews/iframe",
+      "updated_at": "2026-11-30T07:05:22.943037+08:00"
     }
   }
 }

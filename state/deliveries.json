@@ -5767,6 +5767,23 @@
       "source_id": "2548378",
       "source_url": "https://www.cls.cn/detail/2548378",
       "updated_at": "2026-11-30T17:35:47.485928+08:00"
+    },
+    "morning:2026-12-01": {
+      "message_digest": "8f9d50e16630dcca5cc3f3a9f0045da194608b4d44655a43aa37356dab9d524a",
+      "channels": {
+        "mail-api-main": {
+          "status": "success",
+          "completed_parts": [
+            0
+          ],
+          "parts_total": 1,
+          "updated_at": "2026-12-01T07:15:30.312568+08:00",
+          "error": null
+        }
+      },
+      "source_id": "2548888",
+      "source_url": "https://www.cls.cn/detail/2548888",
+      "updated_at": "2026-12-01T07:15:30.312568+08:00"
     }
   }
 }

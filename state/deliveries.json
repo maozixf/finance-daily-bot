@@ -5835,6 +5835,40 @@
       "source_id": "2549672",
       "source_url": "https://www.cls.cn/detail/2549672",
       "updated_at": "2026-12-01T17:35:32.007998+08:00"
+    },
+    "morning:2026-12-02": {
+      "message_digest": "7145bf0c019e91b08841efc23e32bb1b66c78c3dbe81d44dd0f13fb0dd231618",
+      "channels": {
+        "mail-api-main": {
+          "status": "success",
+          "completed_parts": [
+            0
+          ],
+          "parts_total": 1,
+          "updated_at": "2026-12-02T07:15:29.167286+08:00",
+          "error": null
+        }
+      },
+      "source_id": "2550187",
+      "source_url": "https://www.cls.cn/detail/2550187",
+      "updated_at": "2026-12-02T07:15:29.167286+08:00"
+    },
+    "pre_market:2026-12-02": {
+      "message_digest": "dee545faee64d2e51db0b6e604671c7ccb8ef3adc42c4d065a49956c26b9dacf",
+      "channels": {
+        "mail-api-main": {
+          "status": "success",
+          "completed_parts": [
+            0
+          ],
+          "parts_total": 1,
+          "updated_at": "2026-12-02T07:15:32.834581+08:00",
+          "error": null
+        }
+      },
+      "source_id": "20etg9xmsxj",
+      "source_url": "https://www.jiuyangongshe.com/a/20etg9xmsxj",
+      "updated_at": "2026-12-02T07:15:32.834581+08:00"
     }
   }
 }

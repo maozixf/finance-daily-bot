@@ -5869,6 +5869,40 @@
       "source_id": "20etg9xmsxj",
       "source_url": "https://www.jiuyangongshe.com/a/20etg9xmsxj",
       "updated_at": "2026-12-02T07:15:32.834581+08:00"
+    },
+    "focus:2026-12-02": {
+      "message_digest": "3445244c1f126366d721b4ce036b3c9bdd1e1306a0fef906183e6c5535e93eb9",
+      "channels": {
+        "mail-api-main": {
+          "status": "success",
+          "completed_parts": [
+            0
+          ],
+          "parts_total": 1,
+          "updated_at": "2026-12-02T17:35:50.208261+08:00",
+          "error": null
+        }
+      },
+      "source_id": "2550901",
+      "source_url": "https://www.cls.cn/detail/2550901",
+      "updated_at": "2026-12-02T17:35:50.208261+08:00"
+    },
+    "limit_review:2026-12-02": {
+      "message_digest": "1e9e24d2947b8cd2f9f66ac17716c8c86c7c3bd405807cd1c975e102d9b121c5",
+      "channels": {
+        "mail-api-main": {
+          "status": "success",
+          "completed_parts": [
+            0
+          ],
+          "parts_total": 1,
+          "updated_at": "2026-12-02T17:35:56.821883+08:00",
+          "error": null
+        }
+      },
+      "source_id": "3yaqs5xtcuf",
+      "source_url": "https://www.jiuyangongshe.com/a/3yaqs5xtcuf",
+      "updated_at": "2026-12-02T17:35:56.821883+08:00"
     }
   }
 }

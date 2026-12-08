@@ -6158,6 +6158,23 @@
       "source_id": "3fv1dq9r7xk",
       "source_url": "https://www.jiuyangongshe.com/a/3fv1dq9r7xk",
       "updated_at": "2026-12-08T16:05:50.789905+08:00"
+    },
+    "focus:2026-12-08": {
+      "message_digest": "ead04619e1f9aeb969c2c661cc6b357bf7f99cabcbd64acf56233dc7e5a390d7",
+      "channels": {
+        "mail-api-main": {
+          "status": "success",
+          "completed_parts": [
+            0
+          ],
+          "parts_total": 1,
+          "updated_at": "2026-12-08T17:35:35.442987+08:00",
+          "error": null
+        }
+      },
+      "source_id": "2556317",
+      "source_url": "https://www.cls.cn/detail/2556317",
+      "updated_at": "2026-12-08T17:35:35.442987+08:00"
     }
   }
 }

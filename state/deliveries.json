@@ -6753,6 +6753,23 @@
       "source_id": "2567155",
       "source_url": "https://www.cls.cn/detail/2567155",
       "updated_at": "2026-12-21T07:15:34.251145+08:00"
+    },
+    "pre_market:2026-12-21": {
+      "message_digest": "e5360aaf89f4a3d26264ba8dc9093cef831da140709801f55d4afa213c144a62",
+      "channels": {
+        "mail-api-main": {
+          "status": "success",
+          "completed_parts": [
+            0
+          ],
+          "parts_total": 1,
+          "updated_at": "2026-12-21T08:00:48.078515+08:00",
+          "error": null
+        }
+      },
+      "source_id": "4etlgv2f7kp",
+      "source_url": "https://www.jiuyangongshe.com/a/4etlgv2f7kp",
+      "updated_at": "2026-12-21T08:00:48.078515+08:00"
     }
   }
 }
